@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "image_path": "data/train/clean_intact/car_train_0000.jpg",
+      "image_name": "car_train_0000.jpg",
+      "status": "success",
+      "predictions": {
+        "cleanliness": {
+          "label": "Грязный",
+          "confidence": 0.526064395904541
+        },
+        "integrity": {
+          "label": "Битый",
+          "confidence": 0.5086250305175781
+        }
+      },
+      "processed_at": "2025-09-13T08:20:38.868073",
+      "image_size": [
+        400,
+        250
+      ],
+      "error": null
+    },
+    {
+      "image_path": "data/train/clean_intact/car_train_0001.jpg",
+      "image_name": "car_train_0001.jpg",
+      "status": "success",
+      "predictions": {
+        "cleanliness": {
+          "label": "Чистый",
+          "confidence": 0.5109151005744934
+        },
+        "integrity": {
+          "label": "Целый",
+          "confidence": 0.5052514672279358
+        }
+      },
+      "processed_at": "2025-09-13T08:20:38.908104",
+      "image_size": [
+        400,
+        250
+      ],
+      "error": null
+    },
+    {
+      "image_path": "data/train/clean_intact/car_train_0002.jpg",
+      "image_name": "car_train_0002.jpg",
+      "status": "success",
+      "predictions": {
+        "cleanliness": {
+          "label": "Чистый",
+          "confidence": 0.5017690658569336
+        },
+        "integrity": {
+          "label": "Целый",
+          "confidence": 0.513954222202301
+        }
+      },
+      "processed_at": "2025-09-13T08:20:38.993187",
+      "image_size": [
+        400,
+        250
+      ],
+      "error": null
+    },
+    {
+      "image_path": "data/train/clean_intact/car_train_0003.jpg",
+      "image_name": "car_train_0003.jpg",
+      "status": "success",
+      "predictions": {
+        "cleanliness": {
+          "label": "Чистый",
+          "confidence": 0.5359735488891602
+        },
+        "integrity": {
+          "label": "Целый",
+          "confidence": 0.5013749003410339
+        }
+      },
+      "processed_at": "2025-09-13T08:20:39.143860",
+      "image_size": [
+        400,
+        250
+      ],
+      "error": null
+    },
+    {
+      "image_path": "data/train/clean_intact/car_train_0004.jpg",
+      "image_name": "car_train_0004.jpg",
+      "status": "success",
+      "predictions": {
+        "cleanliness": {
+          "label": "Грязный",
+          "confidence": 0.5276978015899658
+        },
+        "integrity": {
+          "label": "Целый",
+          "confidence": 0.557976245880127
+        }
+      },
+      "processed_at": "2025-09-13T08:20:39.214891",
+      "image_size": [
+        400,
+        250
+      ],
+      "error": null
+    }
+  ],
+  "processing_stats": {
+    "total_processed": 5,
+    "successful": 5,
+    "failed": 0,
+    "start_time": 
